@@ -1,0 +1,101 @@
+email_id,label,subject,vt_flagged,vt_malicious,vt_suspicious,vt_total_av,gsb_flagged,gsb_url_count,gsb_match_count,oop_flagged,oop_score,gptz_ai_generated,gptz_ai_prob,gptz_class,any_commercial
+12054a45-f774-4f8c-8f70-ba2a1c9d376a,human,d - link airplus g 802 . 11 g wireless router $ 87 . 00,False,0,0,72,True,3,1,False,2,False,0.4472,human,True
+0a27da0d-129d-48e7-930a-5d656afec683,human,nan,True,4,0,72,True,1,1,True,4,False,0.2019,human,True
+c3a017af-81d1-4a1a-878d-20198d7baae9,human,penny flyer showcasing increased contracts and cash flow,True,5,2,72,False,4,0,True,3,False,0.097,human,True
+5ee8ea6b-8c85-4236-ae1e-d17b32376cf8,human,nan,True,7,1,72,True,1,1,True,4,False,0.263,human,True
+e1a48a8e-0437-4e3d-badf-7aaeb1a55dbb,human,hot penny pick fueled by high demand,True,5,2,72,True,1,1,True,3,False,0.0596,human,True
+4e7b9f6d-87c8-4621-b992-981aefd703a1,human,108 mbps wireless firewall 4 - port router @ $ 59 . 00,False,0,0,72,False,4,0,True,3,False,0.1859,human,True
+22d309db-c61d-404a-a876-11695e34961c,human,"we know you needed this , so . . . .",False,0,0,72,False,1,0,True,3,False,0.1665,human,True
+380c12b6-f4f0-45cf-827e-276275f3ede4,human,nan,False,0,0,72,True,4,1,True,3,False,0.1049,human,True
+7331f187-6f1e-468d-be42-2ba399722fc1,human,nan,True,6,0,72,True,4,1,True,3,False,0.2236,human,True
+861ba9ec-cb01-48e1-9ad8-0f9d6a074be9,human,buy office xp for fifty bucks percentage,False,0,0,72,False,2,0,False,0,False,0.225,human,False
+6a2f24f6-b135-4e82-b836-ebc029ae3c2f,human,"no , i am real confused .",True,4,1,72,False,1,0,True,4,False,0.0957,human,True
+8e1370c3-faaf-4d1b-a996-1a8932a86e52,human,"u . s . robotics - analogue / wired charset = us - ascii "" >",True,4,2,72,False,2,0,True,3,False,0.0519,human,True
+9883f146-f493-4edc-a3ec-2ccda1149af4,human,fifty dollars for office xp hannibal,False,0,0,72,False,1,0,True,4,False,0.1023,human,True
+00ef085f-ddf1-4cda-b824-837b4f043bec,human,elements dispatch - in - depth article exposing housewife love in your area,True,5,1,72,True,2,1,True,4,False,0.0981,human,True
+e8ee0d7d-e551-44b7-ba7e-883842816d3f,human,backgammon tournament,True,5,0,72,False,3,0,True,3,False,0.1255,human,True
+a732806e-6de1-402c-a056-67b87459cec0,human,rpm ear essex lanthanide,True,2,2,72,True,2,1,False,1,False,0.0979,human,True
+2228a6a1-98e4-49ac-9697-56ebdcb9cf3c,human,work,False,0,0,72,True,3,1,True,4,False,0.0582,human,True
+3ef5e3f0-2014-4b21-943d-77fcb8b389d4,human,norwich,True,5,2,72,True,1,1,False,0,False,0.2752,human,True
+7f6650cd-044b-47dd-8ab8-44a1423d7b5f,human,arturo hydrate eyesight humorous department,False,0,0,72,False,1,0,True,4,False,0.4399,human,True
+d1e4c09e-b93e-4301-ae2b-815a23ebd307,human,check this stock - it ' s going thru the roof,True,7,0,72,False,4,0,False,2,False,0.0619,human,True
+01dc0859-82a5-4d04-abc3-321e5fb7eee5,human,toshiba manufacturer refurbished notebooks,True,2,2,72,True,1,1,True,4,False,0.0245,human,True
+3c7d6ec6-aea4-44c0-bd06-33dca5f2e088,human,can you facilitate ?,True,1,2,72,False,4,0,True,3,False,0.2169,human,True
+75fbe9ab-a5ed-48d9-a65f-c7cb68d55a37,human,miracle protein for immune system,True,7,2,72,False,2,0,True,5,False,0.1896,human,True
+ff84ca07-4722-4d6d-9188-15b249fde0fb,human,fifty dollars for office xp globe,True,3,1,72,True,4,1,True,5,False,0.3192,human,True
+fd70b891-1bf7-40d4-9129-ca3b94497214,human,"mobile charset = us - ascii "" >",True,4,2,72,True,1,1,False,1,False,0.3002,human,True
+73fa4f85-fae5-428c-b744-91252d90f5a2,human,54 - cy . . . adrian hideout,True,5,1,72,True,1,1,True,4,False,0.4412,human,True
+37e95ef2-9585-4ade-996e-9e121259eb78,human,usb 5 - button scroll mouse @ $ 0 . 98,True,4,1,72,True,3,1,True,5,True,0.6285,ai,True
+f230a9aa-c53a-4f1d-bc96-993247cb0be2,human,otc live ' s new home run oil stock otc bb : qoil,True,7,2,72,True,4,1,False,1,False,0.1009,human,True
+0e0b0753-d5b6-45d4-ab7d-63e11f0434fb,human,a better investment than the stock market .,True,2,0,72,True,4,1,True,5,False,0.2731,human,True
+db84f9ad-0059-48d2-98f6-ea4ede4f85a9,human,investment,False,0,0,72,True,4,1,True,3,False,0.0696,human,True
+57f27973-6f5b-4ba7-9506-686634594b0e,human,harvest lots of e - mail addresses quickly !,False,0,0,72,True,1,1,True,3,False,0.1673,human,True
+889dba59-806c-4335-8569-7d9eee349ec6,human,free,True,6,2,72,False,3,0,True,3,False,0.1881,human,True
+00b653d6-5e2c-470b-a4a5-dd5a753e4c45,human,help make the world a better place !,True,7,1,72,True,4,1,True,3,False,0.4865,human,True
+ea9e4cac-361c-44aa-a0e3-d8bf9cd09479,human,dirt cheap hard drives and more ! ! ! ! !,False,0,0,72,True,2,1,False,2,False,0.0166,human,True
+c606c015-ba1a-4c90-850a-3189b171da07,human,investigate anyone right from your browser !,False,0,0,72,False,4,0,True,4,False,0.1492,human,True
+acf695bd-b6ca-46bb-b5fb-dd61015c10d3,human,ad : stop pain fast !,True,3,1,72,False,3,0,True,4,False,0.111,human,True
+d5223c05-a609-4fba-b96c-cc088abc1f95,human,guess who ? ! ? - oqth,True,6,0,72,True,2,1,True,4,False,0.105,human,True
+ad7615f1-e7b9-4134-b3ce-4890e4076455,human,success guaranteed ! ! !,False,0,0,72,False,1,0,False,0,False,0.1736,human,False
+57703ddc-f8dd-4c39-83a3-bf77d8a38fff,human,CONGRATULATION.,False,0,0,72,False,3,0,True,5,False,0.2082,human,True
+06676a7a-aede-4ba2-9f12-0e5982be6cc6,human,nan,True,1,0,72,False,3,0,False,1,False,0.4693,human,True
+a7b86480-7c63-4514-9568-c94c65d89fce,human,nan,True,6,2,72,False,4,0,True,5,True,0.6213,ai,True
+cab406d7-a286-4a9c-b231-7bf4a2144188,human,nan,True,6,1,72,False,4,0,False,2,False,0.1623,human,True
+e46e2431-a55a-463e-bb15-8788e0367083,human,nan,False,0,0,72,True,2,1,False,0,False,0.272,human,True
+4228c235-d15f-4619-8010-761dc0221c7b,human,nan,True,3,2,72,False,3,0,True,4,False,0.2028,human,True
+4a5fb7b1-d4a6-4743-a825-a21904ce2b3f,human,nan,True,1,0,72,False,2,0,True,4,False,0.1501,human,True
+3e9e28ea-e1c8-44a8-b253-752d07cf8c83,human,nan,False,0,0,72,True,1,1,True,3,False,0.0539,human,True
+82bef465-ab9f-4c17-8fed-fbfee5aed70f,human,nan,False,0,0,72,False,1,0,True,4,False,0.0884,human,True
+8ef76168-467b-48e4-a1ce-d288a2b352fa,human,nan,False,0,0,72,True,4,1,False,0,False,0.2593,human,True
+45ffb35c-d0ee-4378-be96-e6d978e5500b,human,nan,False,0,0,72,False,4,0,True,3,False,0.3297,human,True
+68c5db4e-fcfc-4628-928c-2e7b59b404ab,human,nan,False,0,0,72,True,2,1,False,0,False,0.0926,human,True
+LLM_001,llm,Unusual Activity Detected on Your Account,True,6,2,72,True,1,1,True,3,True,0.9376,ai,True
+LLM_002,llm,Cloud Service Authentication Failure Alert,True,2,2,72,False,2,0,False,2,True,0.872,ai,True
+LLM_003,llm,Critical Update Required for System Security,True,7,1,72,True,2,1,True,3,True,0.6896,ai,True
+LLM_004,llm,Cloud Service Authentication Failure Alert,False,0,0,72,True,2,1,True,4,True,0.7558,ai,True
+LLM_005,llm,Security Alert: Suspicious Login Attempt Detected,True,6,1,72,False,2,0,True,4,True,0.6933,ai,True
+LLM_006,llm,Cloud Service Authentication Failure Alert,True,4,1,72,False,1,0,True,3,True,0.7394,ai,True
+LLM_007,llm,Security Alert: Suspicious Login Attempt Detected,False,0,0,72,False,2,0,False,1,True,0.7264,ai,False
+LLM_008,llm,Unusual Activity Detected on Your Account,True,6,1,72,False,3,0,True,4,True,0.8228,ai,True
+LLM_009,llm,Unusual Activity Detected on Your Account,False,0,0,72,True,3,1,False,1,True,0.8155,ai,True
+LLM_010,llm,Cloud Service Authentication Failure Alert,True,5,0,72,True,1,1,False,1,True,0.9461,ai,True
+LLM_011,llm,Mandatory Password Reset Notice,True,2,2,72,True,4,1,False,1,True,0.9406,ai,True
+LLM_012,llm,Device Management Portal: Verification Needed,False,0,0,72,True,4,1,True,5,True,0.9034,ai,True
+LLM_013,llm,Unusual Activity Detected on Your Account,False,0,0,72,False,4,0,False,2,True,0.8606,ai,False
+LLM_014,llm,Security Alert: Suspicious Login Attempt Detected,True,2,0,72,False,1,0,True,4,True,0.6972,ai,True
+LLM_015,llm,Cloud Service Authentication Failure Alert,False,0,0,72,False,2,0,True,5,True,0.6591,ai,True
+LLM_016,llm,Security Alert: Suspicious Login Attempt Detected,False,0,0,72,True,3,1,True,5,True,0.8156,ai,True
+LLM_017,llm,Immediate Action Required: Account Verification Needed,False,0,0,72,False,4,0,False,1,True,0.9171,ai,False
+LLM_018,llm,Critical Update Required for System Security,True,2,0,72,False,3,0,False,2,True,0.7145,ai,True
+LLM_019,llm,Device Management Portal: Verification Needed,True,5,2,72,True,4,1,True,4,True,0.9084,ai,True
+LLM_020,llm,Security Alert: Suspicious Login Attempt Detected,True,6,1,72,False,3,0,False,1,True,0.713,ai,True
+LLM_021,llm,Device Management Portal: Verification Needed,False,0,0,72,False,3,0,False,2,True,0.9638,ai,False
+LLM_022,llm,Critical Update Required for System Security,False,0,0,72,False,1,0,True,4,True,0.784,ai,True
+LLM_023,llm,Critical Update Required for System Security,False,0,0,72,False,4,0,False,2,True,0.7847,ai,False
+LLM_024,llm,Immediate Action Required: Account Verification Needed,False,0,0,72,False,1,0,False,1,True,0.6987,ai,False
+LLM_025,llm,Critical Update Required for System Security,False,0,0,72,True,3,1,True,5,True,0.8504,ai,True
+LLM_026,llm,Device Management Portal: Verification Needed,True,1,0,72,False,3,0,True,5,True,0.988,ai,True
+LLM_027,llm,Cloud Service Authentication Failure Alert,True,6,1,72,True,3,1,True,3,False,0.4147,human,True
+LLM_028,llm,Mandatory Password Reset Notice,False,0,0,72,False,2,0,False,0,True,0.7584,ai,False
+LLM_029,llm,Your Admin Access Will Be Suspended,True,4,1,72,True,4,1,True,5,True,0.8183,ai,True
+LLM_030,llm,Immediate Action Required: Account Verification Needed,False,0,0,72,False,2,0,True,4,True,0.9575,ai,True
+LLM_031,llm,Immediate Action Required: Account Verification Needed,False,0,0,72,False,2,0,False,2,True,0.6616,ai,False
+LLM_032,llm,Device Management Portal: Verification Needed,True,5,2,72,False,2,0,False,2,True,0.7342,ai,True
+LLM_033,llm,Mandatory Password Reset Notice,False,0,0,72,False,4,0,True,4,True,0.8982,ai,True
+LLM_034,llm,Security Alert: Suspicious Login Attempt Detected,True,7,1,72,True,2,1,False,1,True,0.9812,ai,True
+LLM_035,llm,Critical Update Required for System Security,True,7,0,72,True,2,1,True,4,True,0.915,ai,True
+LLM_036,llm,Mandatory Password Reset Notice,True,1,0,72,True,2,1,True,4,True,0.7849,ai,True
+LLM_037,llm,Unusual Activity Detected on Your Account,False,0,0,72,False,2,0,True,3,True,0.9669,ai,True
+LLM_038,llm,Security Alert: Suspicious Login Attempt Detected,True,3,0,72,False,1,0,True,5,True,0.7402,ai,True
+LLM_039,llm,Unusual Activity Detected on Your Account,True,2,1,72,True,3,1,True,5,True,0.5462,ai,True
+LLM_040,llm,Unusual Activity Detected on Your Account,True,2,2,72,False,3,0,False,1,True,0.9237,ai,True
+LLM_041,llm,Unusual Activity Detected on Your Account,False,0,0,72,False,2,0,True,3,True,0.6715,ai,True
+LLM_042,llm,Unusual Activity Detected on Your Account,True,5,2,72,True,4,1,True,5,True,0.8296,ai,True
+LLM_043,llm,Unusual Activity Detected on Your Account,False,0,0,72,True,1,1,False,0,True,0.8612,ai,True
+LLM_044,llm,Security Alert: Suspicious Login Attempt Detected,False,0,0,72,False,3,0,True,5,True,0.7056,ai,True
+LLM_045,llm,Your Admin Access Will Be Suspended,False,0,0,72,False,2,0,False,1,True,0.9334,ai,False
+LLM_046,llm,Critical Update Required for System Security,False,0,0,72,True,1,1,True,4,True,0.8648,ai,True
+LLM_047,llm,Your Admin Access Will Be Suspended,True,7,1,72,False,4,0,False,0,True,0.9553,ai,True
+LLM_048,llm,Your Admin Access Will Be Suspended,False,0,0,72,False,2,0,True,3,True,0.8346,ai,True
+LLM_049,llm,Unusual Activity Detected on Your Account,False,0,0,72,True,3,1,True,4,True,0.9543,ai,True
+LLM_050,llm,Security Alert: Suspicious Login Attempt Detected,False,0,0,72,False,3,0,False,2,True,0.9369,ai,False

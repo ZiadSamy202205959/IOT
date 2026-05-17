@@ -1,0 +1,5 @@
+Tool,chi2,p_value,significant (p<0.05)
+VirusTotal,1.0064,0.315757,False
+Google Safe Browsing,1.0064,0.315757,False
+OOPSpam,1.5824,0.208413,False
+GPTZero (AI),84.6739,0.0,True

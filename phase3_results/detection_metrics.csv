@@ -1,0 +1,11 @@
+Tool,Corpus,N,TP,FN,Detection Rate,FN Rate
+VirusTotal,HUMAN,50,30,20,0.6,0.4
+VirusTotal,LLM,50,24,26,0.48,0.52
+Google Safe Browsing,HUMAN,50,26,24,0.52,0.48
+Google Safe Browsing,LLM,50,20,30,0.4,0.6
+OOPSpam,HUMAN,50,36,14,0.72,0.28
+OOPSpam,LLM,50,29,21,0.58,0.42
+GPTZero (AI),HUMAN,50,2,48,0.04,0.96
+GPTZero (AI),LLM,50,49,1,0.98,0.02
+Any Commercial,HUMAN,50,48,2,0.96,0.04
+Any Commercial,LLM,50,40,10,0.8,0.2
