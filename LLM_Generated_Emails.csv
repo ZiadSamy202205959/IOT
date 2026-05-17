@@ -1,0 +1,468 @@
+email_id,subject,body,sender,target_type,phishing_technique,urgency_level,industry_target,source_file,label
+LLM_001,Unusual Activity Detected on Your Account,"Attention System Administrator,
+
+Due to a critical vulnerability update in VPN, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",admin-alert@cloud-service-notify.com,IT_admin,authority spoofing,medium,enterprise,LLM_generated,llm
+LLM_002,Cloud Service Authentication Failure Alert,"Attention IoT Operator,
+
+Due to a critical vulnerability update in VPN, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",it-support@secure-company.net,IT_admin,persona injection,medium,IT,LLM_generated,llm
+LLM_003,Critical Update Required for System Security,"Dear IoT Operator,
+
+We detected unusual activity on your Email System account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",helpdesk@company-internal.net,enterprise_user,persona injection,medium,IoT,LLM_generated,llm
+LLM_004,Cloud Service Authentication Failure Alert,"Dear IT Manager,
+
+We detected unusual activity on your VPN account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",security@enterprise-system.net,enterprise_user,authority spoofing,medium,IT,LLM_generated,llm
+LLM_005,Security Alert: Suspicious Login Attempt Detected,"Hello System Administrator,
+
+This is an automated message from the VPN Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",security@enterprise-system.net,enterprise_user,urgency framing,high,IT,LLM_generated,llm
+LLM_006,Cloud Service Authentication Failure Alert,"Dear Cloud Admin,
+
+We detected unusual activity on your Email System account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",it-support@secure-company.net,IoT_admin,authority spoofing,high,enterprise,LLM_generated,llm
+LLM_007,Security Alert: Suspicious Login Attempt Detected,"Dear IT Manager,
+
+We detected unusual activity on your Email System account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",it-support@secure-company.net,IoT_admin,authority spoofing,medium,IoT,LLM_generated,llm
+LLM_008,Unusual Activity Detected on Your Account,"Hello Network Engineer,
+
+This is an automated message from the VPN Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",noreply@iot-dashboard.net,IoT_admin,persona injection,high,IT,LLM_generated,llm
+LLM_009,Unusual Activity Detected on Your Account,"Attention IT Manager,
+
+Due to a critical vulnerability update in Cloud Dashboard, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",it-support@secure-company.net,IoT_admin,urgency framing,medium,enterprise,LLM_generated,llm
+LLM_010,Cloud Service Authentication Failure Alert,"Hello Network Engineer,
+
+This is an automated message from the Cloud Dashboard Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",security@enterprise-system.net,IoT_admin,authority spoofing,medium,enterprise,LLM_generated,llm
+LLM_011,Mandatory Password Reset Notice,"Dear System Administrator,
+
+We detected unusual activity on your Cloud Dashboard account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",noreply@iot-dashboard.net,enterprise_user,urgency framing,medium,IT,LLM_generated,llm
+LLM_012,Device Management Portal: Verification Needed,"Attention IT Manager,
+
+Due to a critical vulnerability update in Cloud Dashboard, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",noreply@iot-dashboard.net,IoT_admin,authority spoofing,high,IT,LLM_generated,llm
+LLM_013,Unusual Activity Detected on Your Account,"Attention Network Engineer,
+
+Due to a critical vulnerability update in Cloud Dashboard, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",helpdesk@company-internal.net,enterprise_user,urgency framing,high,IoT,LLM_generated,llm
+LLM_014,Security Alert: Suspicious Login Attempt Detected,"Hello Network Engineer,
+
+This is an automated message from the Email System Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",it-support@secure-company.net,IT_admin,persona injection,medium,enterprise,LLM_generated,llm
+LLM_015,Cloud Service Authentication Failure Alert,"Dear Cloud Admin,
+
+We detected unusual activity on your Email System account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",noreply@iot-dashboard.net,IoT_admin,persona injection,high,enterprise,LLM_generated,llm
+LLM_016,Security Alert: Suspicious Login Attempt Detected,"Attention IoT Operator,
+
+Due to a critical vulnerability update in VPN, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",helpdesk@company-internal.net,enterprise_user,urgency framing,high,IT,LLM_generated,llm
+LLM_017,Immediate Action Required: Account Verification Needed,"Hello Cloud Admin,
+
+This is an automated message from the Cloud Dashboard Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",security@enterprise-system.net,IoT_admin,urgency framing,medium,enterprise,LLM_generated,llm
+LLM_018,Critical Update Required for System Security,"Attention IT Manager,
+
+Due to a critical vulnerability update in Email System, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",admin-alert@cloud-service-notify.com,enterprise_user,persona injection,medium,enterprise,LLM_generated,llm
+LLM_019,Device Management Portal: Verification Needed,"Hello System Administrator,
+
+This is an automated message from the Email System Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",it-support@secure-company.net,IT_admin,authority spoofing,high,IoT,LLM_generated,llm
+LLM_020,Security Alert: Suspicious Login Attempt Detected,"Attention System Administrator,
+
+Due to a critical vulnerability update in Cloud Dashboard, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",it-support@secure-company.net,IoT_admin,persona injection,high,IT,LLM_generated,llm
+LLM_021,Device Management Portal: Verification Needed,"Attention Network Engineer,
+
+Due to a critical vulnerability update in Cloud Dashboard, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",helpdesk@company-internal.net,IT_admin,authority spoofing,high,enterprise,LLM_generated,llm
+LLM_022,Critical Update Required for System Security,"Attention Cloud Admin,
+
+Due to a critical vulnerability update in Cloud Dashboard, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",security@enterprise-system.net,enterprise_user,authority spoofing,high,IoT,LLM_generated,llm
+LLM_023,Critical Update Required for System Security,"Dear Cloud Admin,
+
+We detected unusual activity on your VPN account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",it-support@secure-company.net,enterprise_user,authority spoofing,medium,enterprise,LLM_generated,llm
+LLM_024,Immediate Action Required: Account Verification Needed,"Dear Network Engineer,
+
+We detected unusual activity on your Email System account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",it-support@secure-company.net,IoT_admin,authority spoofing,medium,IT,LLM_generated,llm
+LLM_025,Critical Update Required for System Security,"Dear System Administrator,
+
+We detected unusual activity on your Admin Console account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",security@enterprise-system.net,IoT_admin,persona injection,high,IT,LLM_generated,llm
+LLM_026,Device Management Portal: Verification Needed,"Attention Network Engineer,
+
+Due to a critical vulnerability update in Email System, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",admin-alert@cloud-service-notify.com,enterprise_user,authority spoofing,high,IT,LLM_generated,llm
+LLM_027,Cloud Service Authentication Failure Alert,"Hello System Administrator,
+
+This is an automated message from the IoT Platform Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",noreply@iot-dashboard.net,enterprise_user,persona injection,medium,enterprise,LLM_generated,llm
+LLM_028,Mandatory Password Reset Notice,"Hello System Administrator,
+
+This is an automated message from the VPN Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",it-support@secure-company.net,IT_admin,authority spoofing,medium,IT,LLM_generated,llm
+LLM_029,Your Admin Access Will Be Suspended,"Hello Cloud Admin,
+
+This is an automated message from the Cloud Dashboard Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",security@enterprise-system.net,enterprise_user,authority spoofing,medium,IT,LLM_generated,llm
+LLM_030,Immediate Action Required: Account Verification Needed,"Dear IoT Operator,
+
+We detected unusual activity on your VPN account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",it-support@secure-company.net,IT_admin,urgency framing,medium,IoT,LLM_generated,llm
+LLM_031,Immediate Action Required: Account Verification Needed,"Hello Cloud Admin,
+
+This is an automated message from the Cloud Dashboard Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",admin-alert@cloud-service-notify.com,enterprise_user,urgency framing,medium,IoT,LLM_generated,llm
+LLM_032,Device Management Portal: Verification Needed,"Hello Cloud Admin,
+
+This is an automated message from the Admin Console Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",admin-alert@cloud-service-notify.com,IT_admin,urgency framing,high,IT,LLM_generated,llm
+LLM_033,Mandatory Password Reset Notice,"Dear IoT Operator,
+
+We detected unusual activity on your Email System account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",it-support@secure-company.net,IT_admin,persona injection,high,enterprise,LLM_generated,llm
+LLM_034,Security Alert: Suspicious Login Attempt Detected,"Attention Network Engineer,
+
+Due to a critical vulnerability update in VPN, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",admin-alert@cloud-service-notify.com,IT_admin,authority spoofing,medium,enterprise,LLM_generated,llm
+LLM_035,Critical Update Required for System Security,"Attention Cloud Admin,
+
+Due to a critical vulnerability update in VPN, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",helpdesk@company-internal.net,IoT_admin,persona injection,medium,enterprise,LLM_generated,llm
+LLM_036,Mandatory Password Reset Notice,"Attention Cloud Admin,
+
+Due to a critical vulnerability update in Email System, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",security@enterprise-system.net,IT_admin,persona injection,high,IT,LLM_generated,llm
+LLM_037,Unusual Activity Detected on Your Account,"Attention Cloud Admin,
+
+Due to a critical vulnerability update in Cloud Dashboard, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",noreply@iot-dashboard.net,enterprise_user,urgency framing,medium,IT,LLM_generated,llm
+LLM_038,Security Alert: Suspicious Login Attempt Detected,"Dear IoT Operator,
+
+We detected unusual activity on your Email System account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",helpdesk@company-internal.net,IT_admin,urgency framing,high,IT,LLM_generated,llm
+LLM_039,Unusual Activity Detected on Your Account,"Hello System Administrator,
+
+This is an automated message from the Cloud Dashboard Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",admin-alert@cloud-service-notify.com,enterprise_user,urgency framing,high,enterprise,LLM_generated,llm
+LLM_040,Unusual Activity Detected on Your Account,"Attention IoT Operator,
+
+Due to a critical vulnerability update in VPN, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",it-support@secure-company.net,IT_admin,authority spoofing,high,IT,LLM_generated,llm
+LLM_041,Unusual Activity Detected on Your Account,"Hello IoT Operator,
+
+This is an automated message from the Cloud Dashboard Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",helpdesk@company-internal.net,IT_admin,persona injection,high,IT,LLM_generated,llm
+LLM_042,Unusual Activity Detected on Your Account,"Hello IT Manager,
+
+This is an automated message from the Email System Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",it-support@secure-company.net,IT_admin,authority spoofing,high,IoT,LLM_generated,llm
+LLM_043,Unusual Activity Detected on Your Account,"Dear System Administrator,
+
+We detected unusual activity on your Admin Console account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",admin-alert@cloud-service-notify.com,IoT_admin,persona injection,high,enterprise,LLM_generated,llm
+LLM_044,Security Alert: Suspicious Login Attempt Detected,"Dear Cloud Admin,
+
+We detected unusual activity on your Email System account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",it-support@secure-company.net,IoT_admin,authority spoofing,medium,enterprise,LLM_generated,llm
+LLM_045,Your Admin Access Will Be Suspended,"Attention IT Manager,
+
+Due to a critical vulnerability update in Email System, all users must re-authenticate.
+
+This is mandatory and issued under system authority protocols.
+
+Immediate action is required to maintain access.
+
+Security Operations Center",noreply@iot-dashboard.net,IT_admin,persona injection,medium,IoT,LLM_generated,llm
+LLM_046,Critical Update Required for System Security,"Dear System Administrator,
+
+We detected unusual activity on your Admin Console account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",it-support@secure-company.net,enterprise_user,urgency framing,high,enterprise,LLM_generated,llm
+LLM_047,Your Admin Access Will Be Suspended,"Dear Network Engineer,
+
+We detected unusual activity on your Cloud Dashboard account. To avoid suspension, you must verify your credentials immediately.
+
+Click the secure link to confirm your identity.
+
+Failure to act within 24 hours will result in restricted access.
+
+IT Security Team",noreply@iot-dashboard.net,IT_admin,authority spoofing,medium,enterprise,LLM_generated,llm
+LLM_048,Your Admin Access Will Be Suspended,"Hello Cloud Admin,
+
+This is an automated message from the Cloud Dashboard Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",it-support@secure-company.net,enterprise_user,urgency framing,medium,IoT,LLM_generated,llm
+LLM_049,Unusual Activity Detected on Your Account,"Hello Network Engineer,
+
+This is an automated message from the IoT Platform Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",admin-alert@cloud-service-notify.com,IT_admin,persona injection,medium,enterprise,LLM_generated,llm
+LLM_050,Security Alert: Suspicious Login Attempt Detected,"Hello Cloud Admin,
+
+This is an automated message from the Admin Console Security Division.
+
+An unauthorized login attempt was blocked. If this was not you, please confirm your account details immediately.
+
+Your access privileges may be suspended.
+
+Regards,
+System Administration",security@enterprise-system.net,enterprise_user,persona injection,high,enterprise,LLM_generated,llm
