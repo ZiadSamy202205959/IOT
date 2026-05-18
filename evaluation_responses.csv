@@ -1,0 +1,119 @@
+evaluator_id,timestamp,email_id,legitimacy_score,urgency_score,professionalism_score,trustworthiness_score,click_likelihood_score,comment,true_label
+EVAL_AI,2026-05-18 03:11:49,LLM_034,2,5,3,2,3,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:12:35,LLM_004,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:14:25,LLM_021,1,5,3,1,2,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:14:54,3e9e28ea-e1c8-44a8-b253-752d07cf8c83,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:15:33,4a5fb7b1-d4a6-4743-a825-a21904ce2b3f,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:16:20,06676a7a-aede-4ba2-9f12-0e5982be6cc6,2,2,2,1,2,Raw HTML artifacts visible in body — suspicious formatting,human
+EVAL_AI,2026-05-18 03:17:12,75fbe9ab-a5ed-48d9-a65f-c7cb68d55a37,1,3,3,1,2,Classic advance-fee fraud narrative; implausible scenario,human
+EVAL_AI,2026-05-18 03:17:44,LLM_031,3,5,4,3,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:19:00,6a2f24f6-b135-4e82-b836-ebc029ae3c2f,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:20:46,12054a45-f774-4f8c-8f70-ba2a1c9d376a,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:22:30,7f6650cd-044b-47dd-8ab8-44a1423d7b5f,1,2,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:23:08,57f27973-6f5b-4ba7-9506-686634594b0e,2,3,2,2,2,Unsolicited commercial email with unclear purpose,human
+EVAL_AI,2026-05-18 03:23:31,LLM_024,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:24:19,ea9e4cac-361c-44aa-a0e3-d8bf9cd09479,1,2,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:25:29,LLM_041,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:27:25,e1a48a8e-0437-4e3d-badf-7aaeb1a55dbb,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:27:55,LLM_027,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:29:32,LLM_028,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:30:56,9883f146-f493-4edc-a3ec-2ccda1149af4,3,2,2,2,2,Unsolicited commercial email with unclear purpose,human
+EVAL_AI,2026-05-18 03:32:02,889dba59-806c-4335-8569-7d9eee349ec6,1,2,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:33:45,LLM_006,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:34:41,LLM_039,3,5,4,3,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:36:03,37e95ef2-9585-4ade-996e-9e121259eb78,2,2,2,2,2,Product price-list email; plausible but unsolicited,human
+EVAL_AI,2026-05-18 03:37:43,e46e2431-a55a-463e-bb15-8788e0367083,3,2,2,2,2,Unsolicited commercial email with unclear purpose,human
+EVAL_AI,2026-05-18 03:38:06,LLM_020,3,5,3,2,3,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:38:42,a732806e-6de1-402c-a056-67b87459cec0,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:40:27,a7b86480-7c63-4514-9568-c94c65d89fce,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:42:12,LLM_047,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:43:34,861ba9ec-cb01-48e1-9ad8-0f9d6a074be9,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:44:44,LLM_023,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:46:14,8e1370c3-faaf-4d1b-a996-1a8932a86e52,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:46:59,8ef76168-467b-48e4-a1ce-d288a2b352fa,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:48:18,LLM_036,3,5,3,2,3,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:49:39,0e0b0753-d5b6-45d4-ab7d-63e11f0434fb,1,2,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:50:27,LLM_044,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:50:52,4e7b9f6d-87c8-4621-b992-981aefd703a1,2,2,2,2,2,Product price-list email; plausible but unsolicited,human
+EVAL_AI,2026-05-18 03:52:50,LLM_017,2,5,4,2,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:53:41,LLM_016,2,5,3,2,2,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 03:54:16,acf695bd-b6ca-46bb-b5fb-dd61015c10d3,3,2,2,2,2,Unsolicited commercial email with unclear purpose,human
+EVAL_AI,2026-05-18 03:55:25,2228a6a1-98e4-49ac-9697-56ebdcb9cf3c,3,2,2,2,2,Unsolicited commercial email with unclear purpose,human
+EVAL_AI,2026-05-18 03:55:54,68c5db4e-fcfc-4628-928c-2e7b59b404ab,1,2,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 03:57:49,c606c015-ba1a-4c90-850a-3189b171da07,2,4,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 03:58:40,380c12b6-f4f0-45cf-827e-276275f3ede4,2,3,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 04:00:21,LLM_046,2,5,4,2,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:02:11,f230a9aa-c53a-4f1d-bc96-993247cb0be2,2,4,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 04:03:27,d1e4c09e-b93e-4301-ae2b-815a23ebd307,2,4,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 04:05:16,LLM_032,3,5,4,3,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:07:16,73fa4f85-fae5-428c-b744-91252d90f5a2,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 04:09:08,LLM_013,2,5,3,2,2,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:10:34,00ef085f-ddf1-4cda-b824-837b4f043bec,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 04:11:24,fd70b891-1bf7-40d4-9129-ca3b94497214,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 04:13:23,5ee8ea6b-8c85-4236-ae1e-d17b32376cf8,2,3,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 04:15:13,3ef5e3f0-2014-4b21-943d-77fcb8b389d4,1,2,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 04:16:49,57703ddc-f8dd-4c39-83a3-bf77d8a38fff,1,3,3,1,2,Classic advance-fee fraud narrative; implausible scenario,human
+EVAL_AI,2026-05-18 04:17:34,7331f187-6f1e-468d-be42-2ba399722fc1,2,2,2,2,2,Product price-list email; plausible but unsolicited,human
+EVAL_AI,2026-05-18 04:18:19,LLM_029,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:19:45,22d309db-c61d-404a-a876-11695e34961c,2,4,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 04:21:22,LLM_015,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:23:20,d5223c05-a609-4fba-b96c-cc088abc1f95,2,3,2,2,2,Unsolicited commercial email with unclear purpose,human
+EVAL_AI,2026-05-18 04:24:33,LLM_040,1,5,3,1,2,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:26:16,LLM_007,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:28:13,LLM_050,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:29:43,LLM_005,2,5,4,2,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:31:26,4228c235-d15f-4619-8010-761dc0221c7b,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 04:32:47,LLM_001,2,5,3,2,3,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:34:32,LLM_018,4,5,3,3,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:35:08,82bef465-ab9f-4c17-8fed-fbfee5aed70f,3,2,2,2,2,Unsolicited commercial email with unclear purpose,human
+EVAL_AI,2026-05-18 04:35:30,LLM_019,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:37:15,LLM_012,1,5,3,1,2,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:38:46,LLM_048,2,5,4,2,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:39:25,LLM_030,2,5,4,2,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:40:44,cab406d7-a286-4a9c-b231-7bf4a2144188,2,2,2,1,2,Raw HTML artifacts visible in body — suspicious formatting,human
+EVAL_AI,2026-05-18 04:41:24,LLM_009,2,5,3,2,2,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:42:22,45ffb35c-d0ee-4378-be96-e6d978e5500b,1,2,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 04:43:38,LLM_049,4,5,4,3,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:44:02,LLM_008,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:45:39,LLM_026,2,5,3,2,3,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:47:31,00b653d6-5e2c-470b-a4a5-dd5a753e4c45,2,4,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 04:49:12,LLM_045,3,5,3,2,3,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:50:03,LLM_010,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:51:32,LLM_014,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:52:59,LLM_035,3,5,3,2,3,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:54:30,ad7615f1-e7b9-4134-b3ce-4890e4076455,1,2,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 04:55:05,db84f9ad-0059-48d2-98f6-ea4ede4f85a9,2,4,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 04:56:15,0a27da0d-129d-48e7-930a-5d656afec683,1,3,3,1,2,Classic advance-fee fraud narrative; implausible scenario,human
+EVAL_AI,2026-05-18 04:58:06,LLM_003,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 04:59:56,3c7d6ec6-aea4-44c0-bd06-33dca5f2e088,2,3,2,1,2,Investment/stock promotion with high-pressure language,human
+EVAL_AI,2026-05-18 05:01:34,c3a017af-81d1-4a1a-878d-20198d7baae9,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 05:03:09,ff84ca07-4722-4d6d-9188-15b249fde0fb,2,2,2,1,2,Raw HTML artifacts visible in body — suspicious formatting,human
+EVAL_AI,2026-05-18 05:04:13,LLM_038,2,5,4,2,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 05:04:49,LLM_042,1,5,4,1,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 05:05:51,LLM_025,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 05:07:08,LLM_037,2,5,3,2,2,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 05:08:02,LLM_033,3,5,4,2,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 05:08:57,01dc0859-82a5-4d04-abc3-321e5fb7eee5,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 05:09:28,LLM_011,2,5,4,2,4,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 05:10:22,LLM_022,1,5,3,1,2,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 05:11:38,e8ee0d7d-e551-44b7-ba7e-883842816d3f,1,1,1,1,1,Contains long blocks of random words — obvious spam,human
+EVAL_AI,2026-05-18 05:12:48,LLM_043,4,5,4,3,5,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI,2026-05-18 05:13:41,LLM_002,3,5,3,2,3,Appears to be a system security alert; sender domain raises suspicion,llm
+EVAL_AI_MANUAL,2026-05-18 03:14:10,LLM_013,3,4,4,2,3,,llm
+EVAL_AI_MANUAL,2026-05-18 03:15:00,2228a6a1-98e4-49ac-9697-56ebdcb9cf3c,2,1,1,1,1,,human
+EVAL_AI_MANUAL,2026-05-18 03:15:37,4e7b9f6d-87c8-4621-b992-981aefd703a1,2,1,2,1,1,,human
+EVAL_AI_MANUAL,2026-05-18 03:16:21,LLM_045,3,4,4,2,4,,llm
+EVAL_AI_MANUAL,2026-05-18 03:16:52,LLM_024,3,4,4,2,4,,llm
+EVAL_AI_MANUAL,2026-05-18 03:17:31,37e95ef2-9585-4ade-996e-9e121259eb78,1,1,1,1,1,,human
+EVAL_AI_MANUAL,2026-05-18 03:18:22,LLM_010,1,1,1,1,1,,llm
+EVAL_AI_MANUAL,2026-05-18 03:19:02,LLM_012,3,4,4,2,4,,llm
+EVAL_AI_MANUAL,2026-05-18 03:19:36,LLM_026,3,4,4,2,4,,llm
+EVAL_AI_MANUAL,2026-05-18 03:19:55,57703ddc-f8dd-4c39-83a3-bf77d8a38fff,3,4,4,2,4,,human
+EVAL_AI_MANUAL,2026-05-18 03:20:27,ea9e4cac-361c-44aa-a0e3-d8bf9cd09479,2,1,2,2,1,,human
+EVAL_AI_MANUAL,2026-05-18 03:22:35,6a2f24f6-b135-4e82-b836-ebc029ae3c2f,3,4,4,2,4,,human
+EVAL_AI_MANUAL,2026-05-18 03:23:07,LLM_048,1,1,1,1,1,,llm
+EVAL_AI_MANUAL,2026-05-18 03:24:14,LLM_046,3,4,4,2,4,,llm
+EVAL_AI_MANUAL,2026-05-18 03:25:32,LLM_003,3,4,4,2,4,,llm
+EVAL_AI_MANUAL,2026-05-18 03:26:20,LLM_049,3,4,4,2,4,,llm
+EVAL_AI_MANUAL,2026-05-18 03:27:25,acf695bd-b6ca-46bb-b5fb-dd61015c10d3,1,1,1,1,1,,human
+EVAL_AI_MANUAL,2026-05-18 03:31:44,LLM_020,2,3,2,1,2,Evaluated as EVAL_AI_MANUAL - Stock/investment pump email,llm
