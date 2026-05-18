@@ -1,0 +1,6 @@
+Tool,Human_Detection_%,LLM_Detection_%,Detection_Gap_%,Human_FN_%,LLM_FN_%,Chi2_Statistic,p_value,Statistically_Significant,Key_Finding
+VirusTotal,60.0,48.0,12.0,40.0,52.0,1.0064,0.315757,False,Traditional antivirus misses 52% of LLM phishing.
+Google Safe Browsing,52.0,40.0,12.0,48.0,60.0,1.0064,0.315757,False,URL-based detection misses 60% of LLM emails (no malicious URLs in templates).
+OOPSpam,72.0,58.0,14.0,28.0,42.0,1.5824,0.208413,False,Content-based scoring catches 58% of LLM phishing; better than URL tools.
+GPTZero (AI),4.0,98.0,-94.0,96.0,2.0,84.6739,0.0,True,GPTZero detects AI-generated text with 98% accuracy (LLM). Legacy tools underperform on LLM.
+Any Commercial,96.0,80.0,16.0,4.0,20.0,N/A,N/A,N/A,Ensemble of commercial tools catches 80% of LLM but still misses 20%.
